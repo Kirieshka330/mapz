@@ -1,0 +1,49 @@
+@startuml
+left to right direction
+skinparam packageStyle rectangle
+skinparam shadowing false
+actor "Відвідувач" as Visitor
+actor "Гість" as Guest
+actor "Зареєстрований клієнт" as Client
+actor "Менеджер" as Manager
+actor "Адміністратор" as Admin
+actor "Технічний спеціаліст" as Technician
+actor "Платіжна система" as Payment
+Visitor <|-- Guest
+Visitor <|-- Client
+rectangle "Сервіс оренди сільськогосподарської техніки" {
+    usecase "Переглянути каталог" as UC01
+    usecase "Зареєструватися" as UC02
+    usecase "Авторизуватися" as UC03
+    usecase "Оформити заявку на оренду" as UC04
+    usecase "Перевірити доступність техніки" as UC05
+    usecase "Розрахувати вартість оренди" as UC06
+    usecase "Замовити доставку" as UC07
+    usecase "Оплатити оренду" as UC08
+    usecase "Скасувати заявку" as UC09
+    usecase "Переглянути історію оренди" as UC10
+    usecase "Підтвердити заявку" as UC11
+    usecase "Керувати каталогом техніки" as UC12
+    usecase "Перевірити технічний стан" as UC13
+    usecase "Керувати користувачами" as UC14
+    usecase "Підтвердити повернення техніки" as UC15
+}
+Visitor -- UC01
+Guest -- UC02
+Client -- UC03
+Client -- UC04
+Client -- UC07
+Client -- UC08
+Client -- UC09
+Client -- UC10
+Manager -- UC11
+Manager -- UC12
+Manager -- UC15
+Technician -- UC13
+Admin -- UC14
+Payment -- UC08
+UC04 ..> UC05 : <<include>>
+UC04 ..> UC06 : <<include>>
+UC07 ..> UC04 : <<extend>>
+UC11 ..> UC13 : <<include>>
+@enduml

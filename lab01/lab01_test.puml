@@ -1,0 +1,11 @@
+@startuml
+class Client {
+    -id: int
+    -fullName: String
+}
+class RentalOrder {
+    -id: int
+    -status: String
+}
+Client "1" -- "0..*" RentalOrder
+@enduml

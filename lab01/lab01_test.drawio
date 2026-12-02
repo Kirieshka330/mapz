@@ -1,0 +1,31 @@
+<mxfile host="app.diagrams.net" scale="1" border="0">
+  <diagram name="Страница-1" id="FHLUZJZZ0wkmMWR4aRQ4">
+    <mxGraphModel dx="1864" dy="1194" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="p-AD98Xb1Qxu-8H7036N-1" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=29;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;whiteSpace=wrap;strokeColor=#D5DAE1;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#F7F8FA;" value="&lt;code&gt;RentalOrder&lt;/code&gt;" vertex="1">
+          <mxGeometry height="90" width="170" x="440" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="p-AD98Xb1Qxu-8H7036N-3" parent="p-AD98Xb1Qxu-8H7036N-1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;fontSize=13;fontColor=#1B1F24;" value="&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;-id: int&lt;br/&gt;-status: String&lt;/code&gt;&lt;/pre&gt;" vertex="1">
+          <mxGeometry height="61" width="170" y="29" as="geometry" />
+        </mxCell>
+        <mxCell id="p-AD98Xb1Qxu-8H7036N-10" edge="1" parent="1" source="p-AD98Xb1Qxu-8H7036N-4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;shape=wire;dashed=1;" target="p-AD98Xb1Qxu-8H7036N-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p-AD98Xb1Qxu-8H7036N-4" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=29;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;whiteSpace=wrap;strokeColor=#D5DAE1;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#F7F8FA;" value="&lt;code&gt;Client&lt;/code&gt;" vertex="1">
+          <mxGeometry height="90" width="170" x="200" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="p-AD98Xb1Qxu-8H7036N-6" parent="p-AD98Xb1Qxu-8H7036N-4" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;fontSize=13;fontColor=#1B1F24;" value="&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;-id: int&lt;br/&gt;-fullName: String&lt;/code&gt;&lt;/pre&gt;" vertex="1">
+          <mxGeometry height="61" width="170" y="29" as="geometry" />
+        </mxCell>
+        <mxCell id="p-AD98Xb1Qxu-8H7036N-11" parent="1" style="text;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;" value="&lt;code&gt;1&lt;/code&gt;" vertex="1">
+          <mxGeometry height="30" width="40" x="374" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="p-AD98Xb1Qxu-8H7036N-16" parent="1" style="text;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;" value="&lt;code&gt;0..*&lt;/code&gt;" vertex="1">
+          <mxGeometry height="30" width="40" x="410" y="450" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
